@@ -7,9 +7,12 @@
 [Unity5的AssetBundle的一点使用心得  ](http://liweizhaolili.blog.163.com/blog/static/162307442015282017852/)
 
 ***
+这里介绍的是如何决定哪些资源将会被打包成AssetBundle.
+会打包成**Assetbundle**的资源会有一个对应**Assetbundle Name**,
+Unity根据设置的**Assetbundle Name**，进行打包。
+**Assetbundle Name**一般是开发者手动设置，这里我们通过脚本和目录规则自动生成**Assetbundle Name**
 
 原则上只有在Prefabs目录里面的 **.prefab** 会被打包，
-会打包成Assetbundle的资源会有一个对应Assetbundle Name。
 我们根据目录结构自动生成AssetBundle Name 如上链接介绍
 
 根据功能划分摆放资源
