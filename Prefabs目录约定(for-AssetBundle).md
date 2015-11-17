@@ -7,7 +7,7 @@
 
 根据功能划分摆放资源
 * Prefabs
-* * Charactor
+  * Charactor
 * * Effects
 * * Scene
 * * UI
