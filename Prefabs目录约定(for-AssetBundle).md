@@ -11,11 +11,13 @@
   * Effects
   * Scene
   * UI
+
 打包Assetbundle时一般来只会将 **.prefab** 打包成AssetBundle
 
 如果子目录名为Textures or Materials
 则会将**.png .jpg**图片和**.mat**材质打包成assetbundle
 目的是share资源，比如ui界面通用的纹理
+
 * Prefabs
   * UI
     * Windows
