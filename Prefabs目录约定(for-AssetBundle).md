@@ -37,10 +37,10 @@ Unity根据设置的**Assetbundle Name**，进行打包。
     * Texutres
       * common.png 
 
-_test.prefab 打包成UI/Windows/Login/test.ab_
-_test.png **不会**单独打包成Assetbundle_
-                      _根据引用需要打包到不同的prefab，比如上面的test.prefab_
-                      _假设test.prefab引用了test.png,test.png的副本就会存在于test.ab_
+_**test.prefab** 打包成**UI/Windows/Login/test.ab**_
+_**test.png** **不会**单独打包成**Assetbundle**_
+                      _根据引用需要打包到不同的**prefab**，比如上面的**test.prefab**_
+                      _假设**test.prefab**引用了**test.png,test.png**的副本就会存在于**test.ab**_
 
 _common.png 会单独打包成Assetbundle, UI/Textures/common.ab_
 
