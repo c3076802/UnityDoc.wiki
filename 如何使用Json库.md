@@ -28,6 +28,7 @@ using Newtonsoft.Json;
 
     _mAssetInfo = JsonConvert.DeserializeObject<AssetInfo>(content);
 ```
+**上文对应的json**
 ```json
 {
     "baseurl" : "http://localhost/asset/",
