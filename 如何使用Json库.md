@@ -5,6 +5,8 @@ Dictionary<string, object> _config = null;
 _config = JsonConvert.DeserializeObject<Dictionary<string, object>>(content);
 ```
 
+***
+
 ```C#
 using Newtonsoft.Json;
 //直接反串行化json到一个对象
