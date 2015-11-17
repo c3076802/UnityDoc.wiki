@@ -1,6 +1,13 @@
-打包AssetBundle
+# 打包AssetBundle
+
+
+***
+
 [Unity5新的AssetBundle系统使用心得](http://blog.csdn.net/langresser_king/article/details/44208585)
 [Unity5的AssetBundle的一点使用心得  ](http://liweizhaolili.blog.163.com/blog/static/162307442015282017852/)
+
+***
+
 原则上只有在Prefabs目录里面的 **.prefab** 会被打包，
 会打包成Assetbundle的资源会有一个对应Assetbundle Name。
 我们根据目录结构自动生成AssetBundle Name 如上链接介绍
