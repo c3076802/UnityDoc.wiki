@@ -8,24 +8,24 @@
 根据功能划分摆放资源
 * Prefabs
   * Charactor
-* * Effects
-* * Scene
-* * UI
+  * Effects
+  * Scene
+  * UI
 打包Assetbundle时一般来只会将 **.prefab** 打包成AssetBundle
 
 如果子目录名为Textures or Materials
 则会将**.png .jpg**图片和**.mat**材质打包成assetbundle
 目的是share资源，比如ui界面通用的纹理
 * Prefabs
-* * UI
-* * * Windows
-* * * * Login
-* * * * * test.prefab <- 打包成UI/Windows/Login/test.ab
-* * * * * test.png <- 这个**不会**单独打包成Assetbundle
+  * UI
+    * Windows
+      * Login
+        * test.prefab <- 打包成UI/Windows/Login/test.ab
+        * test.png <- 这个**不会**单独打包成Assetbundle
                       根据引用需要打包到不同的prefab，比如上面的test.prefab
                       假设test.prefab引用了test.png,test.png的副本就会存在于test.ab
-* * * Texutres
-* * * * common.png <--这个会单独打包成Assetbundle, UI/Textures/common.ab
+    * Texutres
+      * common.png <--这个会单独打包成Assetbundle, UI/Textures/common.ab
 
 **共享文件放在共用目录，其他的放在自己的目录，如果共用文件引用数量不多，可以做多个副本**
 **只有资源会被打包成assetbundle，该资源才会被共享，否者会打包到Prefabs作为副本**
