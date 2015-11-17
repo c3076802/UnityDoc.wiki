@@ -31,5 +31,6 @@ _test.png 这个**不会**单独打包成Assetbundle_
                       _假设test.prefab引用了test.png,test.png的副本就会存在于test.ab_
 
 __这个会单独打包成Assetbundle, UI/Textures/common.ab_
+
 **共享文件放在共用目录，其他的放在自己的目录，如果共用文件引用数量不多，可以做多个副本**
 **只有资源会被打包成assetbundle，该资源才会被共享，否者会打包到Prefabs作为副本**
