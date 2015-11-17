@@ -28,3 +28,16 @@ using Newtonsoft.Json;
 
     _mAssetInfo = JsonConvert.DeserializeObject<AssetInfo>(content);
 ```
+```json
+{
+    "baseurl" : "http://localhost/asset/",
+    "files" : {
+        "tanktest": { "path" : "tanktest", "size" : 0, "crc" : "" },
+        "tanktest_mat": { "path" : "tanktest_mat", "size" : 0, "crc" : "" },
+        "uitest": { "path" : "uitest", "size" : 0, "crc" : "" },
+		"cubetank": { "path" : "cubetank", "size" : 0, "crc" : "" },
+		"tanktex": { "path" : "tanktex", "size" : 0, "crc" : "" },
+		"windowtest": { "path" : "windowtest", "size" : 0, "crc" : "" }
+    }
+}
+```
